@@ -1,0 +1,68 @@
+{
+    "0": {
+        "id": 0,
+        "nome": "Push Ups",
+        "repeticao": "3 x 15",
+        "descricao": "Bom para aquecer"
+    },
+    "1": {
+        "id": 1,
+        "nome": "w",
+        "repeticao": "w",
+        "descricao": "w"
+    },
+    "2": {
+        "id": 2,
+        "nome": "Squats",
+        "repeticao": "4 x 10",
+        "descricao": "Fortalece pernas e gl\u00fateos"
+    },
+    "3": {
+        "id": 3,
+        "nome": "Plank",
+        "repeticao": "3 x 30s",
+        "descricao": "Trabalho de core"
+    },
+    "4": {
+        "id": 4,
+        "nome": "Burpees",
+        "repeticao": "3 x 12",
+        "descricao": "Exerc\u00edcio de alta intensidade"
+    },
+    "5": {
+        "id": 5,
+        "nome": "Lunges",
+        "repeticao": "3 x 10 cada perna",
+        "descricao": "Estabilidade e for\u00e7a nas pernas"
+    },
+    "6": {
+        "id": 6,
+        "nome": "Deadlifts",
+        "repeticao": "4 x 8",
+        "descricao": "Fortalece lombar e pernas"
+    },
+    "7": {
+        "id": 7,
+        "nome": "Pull Ups",
+        "repeticao": "3 x 6",
+        "descricao": "Fortalece costas e bra\u00e7os"
+    },
+    "8": {
+        "id": 8,
+        "nome": "Bench Press",
+        "repeticao": "4 x 8",
+        "descricao": "Fortalece peitoral e tr\u00edceps"
+    },
+    "9": {
+        "id": 9,
+        "nome": "Bicep Curls",
+        "repeticao": "3 x 15",
+        "descricao": "Fortalece os b\u00edceps"
+    },
+    "10": {
+        "id": 10,
+        "nome": "ABC",
+        "repeticao": "12",
+        "descricao": "sdfghjk"
+    }
+}

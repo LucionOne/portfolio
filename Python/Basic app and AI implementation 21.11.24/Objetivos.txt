@@ -1,0 +1,63 @@
+Sistema de Gerenciamento de Treinos
+Descrição do Projeto
+Desenvolver um sistema para gerenciar treinos pessoais. O sistema permitirá a criação, visualização, atualização e exclusão de treinos, além de gerenciar os exercícios e as informações dos alunos.
+
+Requisitos Funcionais
+Cadastro de Exercícios
+
+Adicionar novos exercícios (nome, tipo, repetições)
+Listar todos os exercícios
+Buscar exercícios por nome
+Atualizar informações dos exercícios
+Remover Exercícios
+Cadastro de Treinos
+
+Criar treinos associando exercícios com o número de séries e repetições
+Listar todos os treinos
+Buscar treinos por nome
+Atualizar informações dos treinos
+Remover Treinos
+Relatórios
+
+---> Listar todos os exercícios em um treino específico
+Funcionalidades Adicionais:
+A equipe está livre para propor e implementar funcionalidades adicionais que considerem úteis e interessantes para o sistema. 
+
+Divisão do Projeto:
+Etapa 1 (Até 26/09): Cadastro, Listagem, Busca, Atualização e Remoção de Exercícios
+
+Desenvolver as funcionalidades para cadastrar novos exercícios, listar todos os exercícios cadastrados, buscar exercícios pelo nome, atualizar informações dos exercícios cadastrados e remover exercícios cadastrados.
+Etapa 2 (até 24/10): Cadastro, Listagem, Busca, Atualização e Remoção de Treinos
+
+Desenvolver as funcionalidades para cadastrar novos treinos, listar todos os treinos cadastrados, buscar treinos pelo nome, atualizar informações dos treinos cadastrados e remover treinos cadastrados.
+Etapa 3 (14/11): Implementação de Funcionalidades Adicionais
+
+Propor e desenvolver funcionalidades adicionais que agreguem valor ao sistema. Os alunos devem apresentar suas ideias, justificativas e implementação das funcionalidades.
+Entrega e Avaliação:
+Entrega Parcial: Os Grupos devem apresentar as funcionalidades desenvolvidas a cada etapa.
+Entrega Final: A entrega final do projeto será dia 14/11 com todas as funcionalidades implementadas e testadas.
+Avaliação: O projeto será avaliado com base nos seguintes critérios:
+Critérios de Avaliação
+Funcionalidade Básica (60 pontos):
+
+Cadastro de Exercícios 
+Listagem de Exercícios
+Busca de Exercícios
+Atualização de Exercícios
+Remoção de Exercícios
+Cadastro de Treinos
+Listagem de Treinos
+Busca de Treinos
+Atualização de Treinos
+Remoção de Treinos
+Qualidade do Código (10 pontos):
+
+Organização e Clareza
+Boas Práticas de Programação
+Funcionalidades Adicionais (20 pontos):
+
+Implementação e Utilidade das Funcionalidades Adicionais
+Apresentação: Cada Grupo terá 10 minutos para "vender" o sistema para um banca composta por professores de Educação Física. (10 pontos):
+
+A banca vai comprar teu sistema? (Sim, 10 pontos; Não, 0 pontos)
+Haverá medalhas de Sistema Campeão para o melhor Grupo.

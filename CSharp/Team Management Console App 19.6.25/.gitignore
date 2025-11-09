@@ -1,0 +1,15 @@
+# Ignore build outputs
+bin/
+obj/
+DataBase/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore Visual Studio folder
+.vs/
+
+# Ignore user-specific files
+*.user
+*.suo
+*.userprefs
